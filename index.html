@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quince | Seasonal Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <p class="subtitle">Est. 2023</p>
+            <h1>QUINCE</h1>
+            <nav>
+                <ul>
+                    <li><a href="#featured">Highlights</a></li>
+                    <li><a href="#starters">Starters</a></li>
+                    <li><a href="#mains">Mains</a></li>
+                    <li><a href="#desserts">Desserts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <p class="hero-text">
+            "Experience the freshest ingredients with our new seasonal menu, featuring classic favorites and exciting new creations."
+        </p>
+
+        <section id="featured">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <p class="subtitle">Chef's Recommendations</p>
+                <h2>Signature Dishes</h2>
+            </div>
+
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=600&auto=format&fit=crop" alt="Seafood Paella" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <div>
+                            <h3 class="dish-name">Seafood Paella <span class="badge badge-signature">Signature</span></h3>
+                            <p class="dish-desc">Saffron-infused rice with fresh mussels, shrimp, and squid.</p>
+                        </div>
+                        <span class="dish-price">$19.49</span>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/07/4c/1d/074c1d6161a3ac70435d6209095c8671.jpg" alt="Ravioli" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <div>
+                            <h3 class="dish-name">Spinach Ravioli <span class="badge badge-signature">Signature</span></h3>
+                            <p class="dish-desc">Homemade ravioli filled with fresh spinach and creamy ricotta.</p>
+                        </div>
+                        <span class="dish-price">$13.95</span>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/43/67/87/4367878ef12f798304155933b966c4a0.jpg" alt="Cheesecake" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <div>
+                            <h3 class="dish-name">Berry Cheesecake <span class="badge badge-signature">Signature</span></h3>
+                            <p class="dish-desc">Rich and creamy cheesecake topped with fresh mixed berries.</p>
+                        </div>
+                        <span class="dish-price">$8.99</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="starters">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2>Starters</h2>
+            </div>
+            
+            <h3 class="subcategory-title" style="text-align: center; border: none; margin-bottom: 1.5rem;">Vegetarian</h3>
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/736x/90/7e/0e/907e0ec969115c5b6355d044abb608fc.jpg" alt="Spring Rolls" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Veggie Spring Rolls</h3>
+                        <p class="dish-desc">Crispy wrappers filled with julienned vegetables.</p>
+                        <span class="dish-price">$5.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/b6/40/6b/b6406b91189cac149128e5212c4310b2.jpg" alt="Stuffed Mushrooms" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Stuffed Mushrooms</h3>
+                        <p class="dish-desc">Button mushrooms stuffed with herbs and cheese.</p>
+                        <span class="dish-price">$6.49</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/07/5b/98/075b985d267e20ee0d818e3b7126ebd9.jpg" alt="Caprese Salad" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Caprese Salad <span class="badge badge-signature">Signature</span></h3>
+                        <p class="dish-desc">Fresh tomatoes, mozzarella, basil, and balsamic glaze.</p>
+                        <span class="dish-price">$7.25</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/736x/0b/c4/3c/0bc43c059cd50081d2351e8749c4a7df.jpg" alt="Bruschetta" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Bruschetta</h3>
+                        <p class="dish-desc">Toasted bread topped with diced tomatoes and garlic.</p>
+                        <span class="dish-price">$6.99</span>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="subcategory-title" style="text-align: center; border: none; margin-bottom: 1.5rem; margin-top: -2rem;">Non-Vegetarian</h3>
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?q=80&w=600&auto=format&fit=crop" alt="Chicken Wings" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Chicken Wings</h3>
+                        <p class="dish-desc">Spicy buffalo wings served with blue cheese dip.</p>
+                        <span class="dish-price">$8.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/35/0a/72/350a725683834823cdc2f8db9e242a89.jpg" alt="Shrimp Cocktail" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Shrimp Cocktail <span class="badge badge-signature">Signature</span></h3>
+                        <p class="dish-desc">Chilled shrimp served with zesty cocktail sauce.</p>
+                        <span class="dish-price">$9.95</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/51/d5/da/51d5dae9c9d3a90fa89d217a139c0ccc.jpg" alt="Calamari Rings" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Calamari Rings</h3>
+                        <p class="dish-desc">Golden fried calamari rings with lemon wedges.</p>
+                        <span class="dish-price">$7.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/736x/3e/f6/80/3ef6805699769fda483caa3494c44c49.jpg" alt="Beef Satay" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Beef Satay <span class="badge badge-new">New</span></h3>
+                        <p class="dish-desc">Grilled beef skewers with peanut dipping sauce.</p>
+                        <span class="dish-price">$9.49</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="mains">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2>Main Courses</h2>
+            </div>
+            
+            <h3 class="subcategory-title" style="text-align: center; border: none; margin-bottom: 1.5rem;">Vegetarian</h3>
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?q=80&w=600&auto=format&fit=crop" alt="Mushroom Risotto" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Mushroom Risotto</h3>
+                        <p class="dish-desc">Creamy Arborio rice with wild mushrooms and parmesan.</p>
+                        <span class="dish-price">$12.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/7b/74/3d/7b743dab85cc92c8ccc94d1555f463ec.jpg" alt="Vegetable Stir Fry" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Vegetable Stir Fry</h3>
+                        <p class="dish-desc">Seasonal vegetables wok-tossed in soy ginger sauce.</p>
+                        <span class="dish-price">$11.49</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/d0/89/3a/d0893a27b9d0eb8e32d9a653ccde7cef.jpg" alt="Ravioli" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Spinach Ravioli <span class="badge badge-signature">Signature</span></h3>
+                        <p class="dish-desc">Pasta parcels with ricotta cheese and spinach filling.</p>
+                        <span class="dish-price">$13.95</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/83/91/f2/8391f2e663df2e731dd7ecb788c4f5b4.jpg" alt="Eggplant Parmesan" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Eggplant Parmesan <span class="badge badge-new">New</span></h3>
+                        <p class="dish-desc">Breaded eggplant slices baked with marinara and cheese.</p>
+                        <span class="dish-price">$10.99</span>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="subcategory-title" style="text-align: center; border: none; margin-bottom: 1.5rem; margin-top: -2rem;">Non-Vegetarian</h3>
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/47/f2/9a/47f29aceb35a897986db48c0193bfa0b.jpg" alt="Grilled Salmon" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Grilled Salmon</h3>
+                        <p class="dish-desc">Atlantic salmon fillet with lemon butter sauce.</p>
+                        <span class="dish-price">$18.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?q=80&w=600&auto=format&fit=crop" alt="Steak" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Steak & Mash</h3>
+                        <p class="dish-desc">Juicy sirloin steak served with creamy mashed potatoes.</p>
+                        <span class="dish-price">$21.95</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?q=80&w=600&auto=format&fit=crop" alt="Roasted Chicken" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Roasted Chicken</h3>
+                        <p class="dish-desc">Half chicken roasted with lemon and fresh herbs.</p>
+                        <span class="dish-price">$16.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=600&auto=format&fit=crop" alt="Seafood Paella" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Seafood Paella <span class="badge badge-signature">Signature</span></h3>
+                        <p class="dish-desc">Traditional Spanish rice dish with mixed seafood.</p>
+                        <span class="dish-price">$19.49</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="desserts">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2>Desserts</h2>
+            </div>
+
+            <h3 class="subcategory-title" style="text-align: center; border: none; margin-bottom: 1.5rem;">Chocolate Delight</h3>
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop" alt="Chocolate Cake" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Chocolate Cake</h3>
+                        <p class="dish-desc">Decadent dark chocolate layer cake.</p>
+                        <span class="dish-price">$6.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop" alt="Brownies" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Chocolate Brownies</h3>
+                        <p class="dish-desc">Fudgy walnut brownies served warm.</p>
+                        <span class="dish-price">$5.49</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/72/68/8e/72688eb9b3891ea0c0461e5c2ca57b12.jpg" alt="Chocolate Fondue" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Choco Fondue <span class="badge badge-signature">Signature</span></h3>
+                        <p class="dish-desc">Warm chocolate dip with fruits and marshmallows.</p>
+                        <span class="dish-price">$9.25</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/06/96/85/0696854dd60c491a010737035d5e600d.jpg" alt="Chocolate Mousse" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Chocolate Mousse <span class="badge badge-new">New</span></h3>
+                        <p class="dish-desc">Light and airy mousse topped with whipped cream.</p>
+                        <span class="dish-price">$7.99</span>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="subcategory-title" style="text-align: center; border: none; margin-bottom: 1.5rem; margin-top: -2rem;">Fruit Medley</h3>
+            <div class="visual-menu">
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=600&auto=format&fit=crop" alt="Fruit Tart" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Fruit Tart</h3>
+                        <p class="dish-desc">Pastry shell filled with custard and fresh fruits.</p>
+                        <span class="dish-price">$7.95</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/1200x/cf/41/0f/cf410ff64f3e131d6236f3d5c7b8654b.jpg" alt="Fruit Salad" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Mixed Fruit Salad</h3>
+                        <p class="dish-desc">Seasonal fruits tossed with a hint of mint.</p>
+                        <span class="dish-price">$6.49</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=600&auto=format&fit=crop" alt="Cheesecake" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Berry Cheesecake <span class="badge badge-signature">Signature</span></h3>
+                        <p class="dish-desc">Classic cheesecake with berry compote.</p>
+                        <span class="dish-price">$8.99</span>
+                    </div>
+                </article>
+                <article class="menu-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://i.pinimg.com/736x/e7/c7/64/e7c764fed4af7d7414f5eda50e89a1e6.jpg" alt="Mango Sorbet" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="dish-name">Mango Sorbet</h3>
+                        <p class="dish-desc">Refreshing dairy-free frozen mango dessert.</p>
+                        <span class="dish-price">$5.99</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content container">
+            <h2>QUINCE</h2>
+            <div class="contact-info">
+                <p>123 Culinary Avenue, Flavor District</p>
+                <p>(083) 555-0199 • hello@quince.com</p>
+                <br>
+                <div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1rem; display: inline-block;">
+                    <p><strong>Opening Hours</strong></p>
+                    <p>Mon to Fri: 11 AM — 9 PM</p>
+                    <p>Sat & Sun: 11 AM — 12 PM</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+
+:root {
+    /* Bảng màu chủ đạo: Rustic Elegance */
+    --color-bg: #F9F7F2;         
+    --color-text-main: #2C2C2C;   
+    --color-text-light: #666666; 
+    --color-accent: #C8553D;      
+    --color-primary: #3A4D39;    
+    --color-border: #E0DCD3;     
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;         
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 3rem;
+    --container-width: 1200px
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text-main);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    height: auto;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem); 
+    line-height: 1.1;
+    margin-bottom: var(--spacing-sm);
+}
+
+h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 2px;
+    background-color: var(--color-accent);
+    margin: 10px auto 0;
+}
+
+.subtitle {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    text-align: center;
+    margin-bottom: var(--spacing-sm);
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+
+header {
+    padding: var(--spacing-lg) 0;
+    text-align: center;
+    border-bottom: 1px solid var(--color-border);
+}
+
+nav ul {
+    display: flex; 
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin-top: var(--spacing-md);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-text-main);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--color-accent);
+}
+
+.hero-text {
+    text-align: center;
+    max-width: 600px;
+    margin: var(--spacing-lg) auto;
+    font-style: italic;
+    color: var(--color-text-light);
+}
+
+.visual-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 2.5rem;
+    margin-bottom: 5rem;
+}
+
+
+.menu-card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    border-color: var(--color-accent);
+}
+
+.card-image {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    /* Zoom nhẹ ảnh khi hover */
+    transition: transform 0.5s ease;
+}
+
+.menu-card:hover .card-image {
+    transform: scale(1.05);
+}
+
+.card-image-wrapper {
+    overflow: hidden; /* Giữ cho ảnh không bị tràn ra ngoài khi zoom */
+}
+
+.card-content {
+    padding: 2rem;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.dish-name {
+    font-family: var(--font-heading);
+    font-size: 1.3rem; /* Adjusted for longer English names */
+    margin-bottom: 0.5rem;
+    color: var(--color-primary);
+}
+
+.dish-desc {
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+    margin-bottom: 1.5rem;
+}
+
+.dish-price {
+    font-weight: 700;
+    color: var(--color-accent);
+    font-size: 1.2rem;
+    margin-top: auto;
+}
+
+.text-menu-section {
+    max-width: 800px;
+    margin: 0 auto 5rem;
+}
+
+.menu-category {
+    margin-bottom: 4rem;
+}
+
+.subcategory-title {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin: 2rem 0 1rem;
+    border-bottom: 1px dashed var(--color-border);
+    display: block;
+    padding-bottom: 0.5rem;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px dotted var(--color-border);
+    padding-bottom: 0.5rem;
+}
+
+.item-details h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.2rem;
+    color: var(--color-text-main);
+}
+
+.item-price {
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-left: 2rem;
+    white-space: nowrap; 
+}
+
+.badge {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    padding: 0.25em 0.6em;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    letter-spacing: 0.05em;
+    display: inline-block;
+}
+
+.badge-signature {
+    background-color: var(--color-accent);
+    color: white;
+    border: 1px solid var(--color-accent);
+}
+
+.badge-new {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+footer {
+    background-color: var(--color-primary);
+    color: #fff;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.footer-content h2 {
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.footer-content h2::after {
+    background-color: rgba(255,255,255,0.3);
+}
+
+.contact-info {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
